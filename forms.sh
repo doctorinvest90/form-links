@@ -78,3 +78,6 @@ form essencial-checkin https://forms.fillout.com/t/6AmTCYAukDus claro "ESSENCIAL
 
 # Leads
 form quiz https://forms.fillout.com/t/vR3RjRe7sQus escuro "GESTÃO DE PATRIMÔNIO" "6 perguntas sobre sua carteira" "1 minuto para ver se a gestão faz sentido para você" "6 perguntas sobre o seu patrimônio" "1 minuto para ver se a gestão da Doctor Invest faz sentido para você. Hélio Barros" 88
+
+# Saída de cliente (o Hélio manda à mão; a Sofia só gera o link com ?codigo=)
+form saida https://forms.fillout.com/t/x6GdTLxiHBus claro "ANTES DE ENCERRAR" "7 perguntas rápidas" "2 minutos, e eu leio cada resposta" "Antes de encerrar · Doctor Invest" "7 perguntas, 2 minutos. Eu leio cada resposta pessoalmente. Doctor Invest · Hélio Barros"

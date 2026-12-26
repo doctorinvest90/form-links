@@ -13,6 +13,7 @@ Cada pasta tem imagem, título e descrição próprios para o card do WhatsApp. 
 | `essencial-entrevista/` | `5sgiDf7R2Tus` | `claud.md/execution/essencial_watcher.py` (Msg 1 da venda) |
 | `essencial-checkin/` | `6AmTCYAukDus` | envio manual |
 | `quiz/` | `vR3RjRe7sQus` | envio manual (bio, DM). Anúncios seguem no link direto do Fillout. |
+| `saida/` | `x6GdTLxiHBus` | `SAIDA_FORM_URL` no `.env` do twenty-followup-sync (o Hélio manda à mão, com `?codigo=`) |
 
 Ficam de fora, de propósito: o CTA da newsletter (`qyMsDjro6kus`) vive em e-mail, onde não há card, e o `click-audit` do beehiiv procura o domínio do Fillout; o Estudo de Alocação (`jMJQg14vTUus`) vai embutido em iframe na página do estudo.
 
